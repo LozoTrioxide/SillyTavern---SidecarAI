@@ -20,7 +20,7 @@ You save money and get more features. Win-win.
 
 1. Open SillyTavern
 2. Go to **Extensions** → **Download Extensions & Assets**
-3. Paste: `https://github.com/skirianov/sidecar-ai`
+3. Paste: `https://github.com/LozoTrioxide/SillyTavern---SidecarAI`
 4. Click **Download**
 5. Refresh the page (Ctrl+Shift+R / Cmd+Shift+R)
 6. Go to **Extensions** tab → Find **"Sidecar AI"** → Click to expand
@@ -165,9 +165,9 @@ AI-generated content is sandboxed to prevent it from breaking SillyTavern. See `
 
 ## Links
 
-- **GitHub:** https://github.com/skirianov/sidecar-ai
-- **Issues:** https://github.com/skirianov/sidecar-ai/issues
-- **Ko-fi:** https://ko-fi.com/sidecarai (if you want to support development)
+- **GitHub:** https://github.com/LozoTrioxide/SillyTavern---SidecarAI
+- **Issues:** https://github.com/LozoTrioxide/SillyTavern---SidecarAI/issues
+<!-- Original Ko-fi: https://ko-fi.com/sidecarai -->
 
 ## License
 
