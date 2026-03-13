@@ -1,5 +1,13 @@
 # Sidecar AI
 
+## 🔧 Maintained by Trioxide Technical Services
+
+This is a community-maintained fork of the original sidecar-ai extension.  
+**Original Author:** skirianov  
+**Current Maintainer:** LozoTrioxide / Trioxide Technical Services
+
+---
+
 A SillyTavern extension that lets you run extra AI tasks alongside your main roleplay conversation. Use cheap models for things like commentary sections, relationship tracking, or meta-analysis while your expensive model handles the actual roleplay.
 
 ## What's This For?
@@ -7,10 +15,11 @@ A SillyTavern extension that lets you run extra AI tasks alongside your main rol
 Running Gemini 3 Pro or Claude Opus for everything gets expensive fast. Sidecar AI lets you offload auxiliary tasks to cheaper models (like GPT-4o-mini or Deepseek) so you can add cool features without breaking the bank.
 
 **Example setup:**
-- Main AI (Claude Opus): Handles roleplay responses
-- Sidecar 1 (GPT-4o-mini): Adds reader comment sections
-- Sidecar 2 (Deepseek): Tracks relationships and stats
-- Sidecar 3 (GPT-4o-mini): Generates actor interviews
+
+* Main AI (Claude Opus): Handles roleplay responses
+* Sidecar 1 (GPT-4o-mini): Adds reader comment sections
+* Sidecar 2 (Deepseek): Tracks relationships and stats
+* Sidecar 3 (GPT-4o-mini): Generates actor interviews
 
 You save money and get more features. Win-win.
 
@@ -78,27 +87,28 @@ Uses your existing SillyTavern API connection, so no extra setup needed.
 
 ### Format Styles
 
-- **HTML+CSS:** Rich formatting with cards and colors (default)
-- **Markdown:** Simple text formatting
-- **XML:** Structured data
-- **Random Beautify:** Creative styling that changes each time
+* **HTML+CSS:** Rich formatting with cards and colors (default)
+* **Markdown:** Simple text formatting
+* **XML:** Structured data
+* **Random Beautify:** Creative styling that changes each time
 
 ### API Keys
 
 You can either:
-- Use SillyTavern's saved API keys (recommended - set them up in Settings → API Connections)
-- Set a key per sidecar (useful if you want different keys for different sidecars)
+
+* Use SillyTavern's saved API keys (recommended - set them up in Settings → API Connections)
+* Set a key per sidecar (useful if you want different keys for different sidecars)
 
 ## Templates
 
 There are a bunch of pre-made templates you can import:
 
-- **Actor Interview** - Characters break the fourth wall and comment on the scene
-- **Reader Comments** - Simulated comment sections like on fanfiction sites
-- **Relationship Matrix** - Tracks relationships, stats, character states, location, etc.
-- **Director's Commentary** - DVD commentary-style analysis
-- **Soundtrack Suggester** - Suggests music that fits the scene
-- **Art Prompt Generator** - Creates prompts for Stable Diffusion/Midjourney
+* **Actor Interview** - Characters break the fourth wall and comment on the scene
+* **Reader Comments** - Simulated comment sections like on fanfiction sites
+* **Relationship Matrix** - Tracks relationships, stats, character states, location, etc.
+* **Director's Commentary** - DVD commentary-style analysis
+* **Soundtrack Suggester** - Suggests music that fits the scene
+* **Art Prompt Generator** - Creates prompts for Stable Diffusion/Midjourney
 
 Import them via the Templates button, or check `templates/README.md` for details.
 
@@ -111,9 +121,10 @@ If you have multiple sidecars using the same provider/model, set them to "Batch"
 ### Context Control
 
 You can control what each sidecar sees:
-- How many recent messages (1-50)
-- Whether to include character card, user card, world card
-- History depth (how many previous sidecar outputs to include)
+
+* How many recent messages (1-50)
+* Whether to include character card, user card, world card
+* History depth (how many previous sidecar outputs to include)
 
 ### Console Commands
 
@@ -131,31 +142,35 @@ window.addOnsExtension.retryAddon('addon_id', 'message_id');
 ## Troubleshooting
 
 **Sidecars not running?**
-- Check if it's enabled (toggle switch)
-- Make sure API key is set (either in sidecar or SillyTavern)
-- Check browser console for errors (F12)
+
+* Check if it's enabled (toggle switch)
+* Make sure API key is set (either in sidecar or SillyTavern)
+* Check browser console for errors (F12)
 
 **Results not showing up?**
-- If using "Outside Chatlog", look for expandable cards below messages
-- If using "Chat History", results are HTML comments (view page source)
+
+* If using "Outside Chatlog", look for expandable cards below messages
+* If using "Chat History", results are HTML comments (view page source)
 
 **AI Maker not working?**
-- Make sure you have at least one API connection set up in Settings → API Connections
-- Check console for specific errors
+
+* Make sure you have at least one API connection set up in Settings → API Connections
+* Check console for specific errors
 
 **API errors?**
-- Verify your API key is valid
-- Test connection using the "Test Connection" button
-- Check if you're hitting rate limits
+
+* Verify your API key is valid
+* Test connection using the "Test Connection" button
+* Check if you're hitting rate limits
 
 ## Contributing
 
 This is a community project. Contributions welcome:
 
-- New templates (add to `templates/community/`)
-- Bug reports (open an issue)
-- Feature ideas (open an issue)
-- Code improvements (submit a PR)
+* New templates (add to `templates/community/`)
+* Bug reports (open an issue)
+* Feature ideas (open an issue)
+* Code improvements (submit a PR)
 
 Before contributing, check existing issues/PRs, test your changes, and update CHANGELOG.md if needed.
 
@@ -165,8 +180,10 @@ AI-generated content is sandboxed to prevent it from breaking SillyTavern. See `
 
 ## Links
 
-- **GitHub:** https://github.com/LozoTrioxide/SillyTavern---SidecarAI
-- **Issues:** https://github.com/LozoTrioxide/SillyTavern---SidecarAI/issues
+* **GitHub:** https://github.com/LozoTrioxide/SillyTavern---SidecarAI
+* **Issues:** https://github.com/LozoTrioxide/SillyTavern---SidecarAI/issues
+
+<!-- Original project by skirianov: https://github.com/skirianov/sidecar-ai -->
 <!-- Original Ko-fi: https://ko-fi.com/sidecarai -->
 
 ## License
